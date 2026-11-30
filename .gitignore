@@ -1,0 +1,14 @@
+## .NET build output
+bin/
+obj/
+*.user
+*.suo
+
+## IDEs
+.vs/
+.idea/
+.vscode/
+
+## Secrets / local config
+appsettings.Local.json
+secrets.json
